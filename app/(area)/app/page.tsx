@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { AulasApp } from '@/components/AulasApp'
 import { getAluno } from '@/lib/aluno'
 import { APPS, APP_URL, PLANOS_URL, PRECOS, SIGLAS_DISPONIVEIS, appDoAluno, appsDoAluno, temCombo } from '@/lib/app'
 import { getProdutosDoAluno } from '@/lib/produtos'
@@ -61,6 +62,8 @@ export default async function PaginaApp({ searchParams }: Props) {
           <img src={`/app/telas/${vitrine.telas.inicio}`} alt="Tela inicial do app, com o plano de hoje, a patente e as revisões do dia" width={750} height={1624} />
         </div>
       </section>
+
+      <AulasApp />
 
       <section className="secao" aria-labelledby="titulo-telas">
         <h2 id="titulo-telas" className="secao-titulo">

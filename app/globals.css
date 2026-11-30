@@ -1337,3 +1337,81 @@ a.filtro {
   color: var(--text-3);
   font-size: 15px;
 }
+
+/* Aulas do app (components/AulasApp.tsx) */
+.aula-primeira,
+.aula-cartao {
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.aula-primeira {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px;
+  background: var(--y-a10);
+  border: 1px solid var(--y-a30);
+  border-radius: var(--radius);
+}
+.aula-primeira:hover,
+.aula-cartao:hover {
+  border-color: var(--y-500);
+}
+.aula-primeira img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.aula-primeira > span {
+  display: grid;
+  gap: 2px;
+}
+.aula-primeira span span,
+.aula-cartao span {
+  color: var(--text-3);
+  font-size: 14px;
+}
+.aula-cartao strong,
+.aula-cartao span {
+  padding: 0 4px;
+}
+.aula-janela {
+  width: min(860px, calc(100vw - 32px));
+  max-width: none;
+  margin: auto;
+  padding: 0;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius);
+}
+.aula-janela::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+}
+.aula-janela-corpo {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+}
+.aula-janela-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.aula-janela-topo h3 {
+  min-width: 0;
+  font-size: 17px;
+}
+.aula-janela iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 0;
+  border-radius: 10px;
+}

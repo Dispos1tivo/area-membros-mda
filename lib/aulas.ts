@@ -11,4 +11,9 @@ export const AULAS: Aula[] = [
   { id: '1.3', titulo: 'Bem-vindo ao Método da Aprovação', duracao: '1:08', yt: 'TbkON0MyHFk' },
   { id: '1.4', titulo: 'O Método FARDA: o ciclo da sua semana', duracao: '1:24', yt: 'OhCDxZzruwA' },
   { id: '1.5', titulo: 'O mapa do app: como o menu está organizado', duracao: '1:17', yt: 'Nfgm1l5huFc' },
+  { id: '2.2', titulo: 'Meus concursos e a troca de concurso', duracao: '1:14', yt: 'Iwd12oJ9DKI' },
+  { id: '2.3', titulo: 'Ajustes, Meu acesso e Novidades', duracao: '1:43', yt: 'afF0TThPGVI' },
+  { id: '3.1', titulo: 'Início: o seu painel do dia', duracao: '1:42', yt: 'PZKZvYU7tsY' },
+  { id: '3.2', titulo: 'Cronograma inteligente: a sua semana', duracao: '1:43', yt: 'YQpyWuIcPnI' },
+  { id: '3.3', titulo: 'Edital verticalizado: o mapa da prova', duracao: '1:22', yt: 'RHUKLrhglW0' },
 ]

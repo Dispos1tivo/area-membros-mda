@@ -16,4 +16,9 @@ export const AULAS: Aula[] = [
   { id: '3.1', titulo: 'Início: o seu painel do dia', duracao: '1:42', yt: 'PZKZvYU7tsY' },
   { id: '3.2', titulo: 'Cronograma inteligente: a sua semana', duracao: '1:43', yt: 'YQpyWuIcPnI' },
   { id: '3.3', titulo: 'Edital verticalizado: o mapa da prova', duracao: '1:22', yt: 'RHUKLrhglW0' },
+  { id: '3.4', titulo: 'Estudar agora: o relógio de horas líquidas', duracao: '1:27', yt: 'zcd1vJA6dCs' },
+  { id: '3.5', titulo: 'Apostilas: continue lendo, tópicos, busca e grifos', duracao: '1:34', yt: '5a3HpGeS31I' },
+  { id: '3.6', titulo: 'Biblioteca: aulas, áudios, vídeos e PDFs', duracao: '1:19', yt: 'q2YKcjh0uIY' },
+  { id: '3.7', titulo: 'Mapas mentais: revise testando a memória', duracao: '1:18', yt: '7bp1Vgy7v2g' },
+  { id: '3.8', titulo: 'Revisões programadas: vença a curva do esquecimento', duracao: '1:34', yt: 'jD0LBxLnH9I' },
 ]
